@@ -25,7 +25,7 @@
 Дані, які надає API будть отримані у форматі JSON файлу.
 Приклад структури JSON файлу,у якому зберігаються дані:
 
- {''''q'''': , ''''from'''': , ''''to'''': , ''''params'''': {'sane': [], 'q': [], 'to': [], 'app_key': [], 'app_id': []}, ''''more'''': , ''''count'''': , ''''hits'''':[{''''recipe'''': {''''uri'''': , ''''label'''': , ''''image'''': , ''''source'''': , ''''url'''': , ''''yield'''': , ''''dietLabels'''': [], ''''healthLabels'''': [], ''''cautions'''': [], ''''ingredientLines'''': [], ''''ingredients'''': [{'text': , 'weight', {}], ''''calories'''': , ''''totalWeight'''': , ''''totalTime'''': , ''''totalNutrients'''': { }, ''''digest'''': []}]}, ''''bookmarked'''': , ''''bought'''': }]}
+{''''q'''': , ''''from'''': , ''''to'''': , ''''params'''': {'sane': [], 'q': [], 'to': [], 'app_key': [], 'app_id': []}, ''''more'''': , ''''count'''': , ''''hits'''':[{''''recipe'''': {''''uri'''': , ''''label'''': , ''''image'''': , ''''source'''': , ''''url'''': , ''''yield'''': , ''''dietLabels'''': [], ''''healthLabels'''': [], ''''cautions'''': [], ''''ingredientLines'''': [], ''''ingredients'''': [{'text': , 'weight', {}], ''''calories'''': , ''''totalWeight'''': , ''''totalTime'''': , ''''totalNutrients'''': { }, ''''digest'''': []}]}, ''''bookmarked'''': , ''''bought'''': }]}
 
 ====Опис можливостей модулів, пакунків модулів, бібліотек, які будуть використовуватися для роботи з даними у програмі, що проектується====
 У програмі буде використовуватись бібліотека requests.
