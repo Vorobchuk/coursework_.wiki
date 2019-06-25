@@ -1,1 +1,1 @@
-diagrams/recipe_diagram.pdf
+[[diagrams/arrays_diagram.jpg]]
