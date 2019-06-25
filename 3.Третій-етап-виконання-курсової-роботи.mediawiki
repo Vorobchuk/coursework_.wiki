@@ -9,4 +9,4 @@
 Класи '''Recipe''', '''Ingredient''', та '''Nutrient''' були створені для ініціалізації даних рецепту, представлення інгредієнтів та поживних речовин продуктів.
 
 Діаграма класів:
-[[File:/home/alina/cursova/diagrams/recipe_diagram.jpg|none|100px|caption]]
+[[File:diagrams/arrays_diagram.jpg|none|100px|caption]]
