@@ -1,1 +1,0 @@
-![](diagrams/arrays_diagram.jpg)
