@@ -11,14 +11,15 @@
 '''Діаграма класів''':
 [[https://github.com/Vorobchuk/coursework_/blob/master/diagrams/recipe_diagram.jpg]]
 
-====Опис абстрактного типу даних '''DynamicArray'''====:
-*__len__(): повертає кількість елементів у масиві.
-*__getitem__(index): повертає значення елемента за заданим індексом.
-*append(value): додає значеня в кінець масиву.
-*_resize(capacity): змінює розмір початкового масиву. 
-*_make_array(size): створює масив.
-*insert(index, value): вствляє елемент з певним значенням за даним індексом.
-*remove(value):видаляє перший елемент, який зустрічається, за даним значеням.
+==== Опис абстрактного типу даних '''DynamicArray''': ====
+*<code> __init__() </code> : для ініціалізації.
+*<code> __len__() </code>: повертає кількість елементів у масиві.
+*<code>__getitem__(index) </code>: повертає значення елемента за заданим індексом.
+*<code> append(value) </code>: додає значеня в кінець масиву.
+*<code> _resize(capacity) </code>: змінює розмір початкового масиву. 
+*<code> _make_array(size) </code>: створює масив.
+*<code> insert(index, value) </code>: вствляє елемент з певним значенням за даним індексом.
+*<code> remove(value) </code>:видаляє перший елемент, який зустрічається, за даним значеням.
 
 '''Діаграма абстрактного типу даних''':
 [[https://github.com/Vorobchuk/coursework_/blob/master/diagrams/arrays_diagram.jpg]]
