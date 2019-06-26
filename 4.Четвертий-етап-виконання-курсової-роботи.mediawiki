@@ -1,1 +1,53 @@
-.
+===Опис даних, які накопичені для подальшої обробки необхідних для виконання дослідження===
+Для опрацювання даних була використана бібліотека '''requests''' - вона виконує запит та обробляє відповідь.
+Для того, щоб отримати дані у форматі JSON і для легкої роботи з ними потрібно викликати метод '''json''' об’єкта '''response'''.
+<code> self.request.json() </code>	
+
+Обсяг даних залежить від того, який продукт або яку страву користувач введе для пошуку рецептів.
+Обсяг інформації про рецепт - також різний, оскільки це залежить від кількості інгредієнтів та поживних речовин.
+
+===Опис результатів обчислювальних експериментів===
+'''Вхідні дані:'''
+*страва або продукт.
+*кількість рецептів для відображення.
+*кількість калорій страви.
+
+Також, за бажанням, користувач може ввести певні <ins>характеристи до страви</ins>.
+
+Тому результат програми залежить від того, що введе користувач.
+
+'''Приклад виконання програми:'''
+
+ Hello! This is a program to find any recipe you want.
+ You can also enter some characteristics to your dish.
+ Here you can not only find a recipe, but also find out how much calories does your dish have,
+ from what nutrients does it consists and to what categories it belongs.
+ Let's start!
+
+ Enter a dish to find a recipe: apple pie
+ Enter number of recipes: 1
+ Enter number of max calories or enter '0' if it doesn't matter: 600
+ do you want to choose label?
+ health labels: [Alcohol-Free, Fish-Free, Low-Sugar, Peanut-Free, Soy-Free, Vegan, Vegetarian]
+ yes/no: yes
+ Enter labels: Vegetarian, Peanut-Free
+ do you want to choose diet?
+ diets: [High-Fiber, High-Protein, Low-Carb, Low-Fat, Balanced]
+ yes/no: no
+
+Результат:
+ Click here to learn more:  http://www.cookingchanneltv.com/recipes/kelsey-nixon/apple-pie-shake.html
+ Name: Apple Pie Shake
+ Calories: 539.76
+ Labels: Vegetarian, Peanut-Free, Tree-Nut-Free, Alcohol-Free
+ CAUTIONS!!!
+ Contains: Sulfites
+ 2 scoops vanilla ice cream		WEIGHT:  200.0
+ 1/2 cup whole milk		WEIGHT:  122.0
+ 1/8 slice apple pie, frozen and then thawed 30 minutes		WEIGHT:  19.38
+ All nutrients:
+ Energy:539.76, Fat:28.39, Saturated:16.45, Monounsaturated:7.97, Polyunsaturated:1.79, Carbs:60.24, Fiber:1.4, 
+ Sugars:48.6, Sugars, added:42.44, Protein:11.31, Cholesterol:100.2, Sodium:253.34, Calcium:395.22, 
+ Magnesium:41.56, Potassium:574.35, Iron:0.43, Zinc:1.87, Phosphorus:317.91, Vitamin A:294.25, Vitamin C:1.53, 
+ Thiamin (B1):0.17, Riboflavin (B2):0.71, Niacin (B3):0.58, Vitamin B6:0.15, Folate equivalent (total):23.46, 
+ Folate (food):16.88, Folic acid:3.88, Vitamin B12:1.33, Vitamin D:1.99, Vitamin E:0.69, Vitamin K:0.97
